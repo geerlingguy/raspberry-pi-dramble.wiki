@@ -1,1 +1,0 @@
-This section of the Wiki contains general benchmarks for the Raspberry Pi and essential accessories, as well as more specific benchmarks of the Raspberry Pi Dramble cluster as a whole.
