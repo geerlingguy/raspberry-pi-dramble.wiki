@@ -1,0 +1,1 @@
+This page will contain information about formatting and using external USB drives with the Raspberry Pi to help with performance and mitigating issues with microSD card wear and tear.
