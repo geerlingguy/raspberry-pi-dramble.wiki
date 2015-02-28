@@ -1,3 +1,5 @@
+[[Home]]
+
 **Benchmarks**
 * [[microSD Card Benchmarks]]
 * [[Networking Benchmarks]]
