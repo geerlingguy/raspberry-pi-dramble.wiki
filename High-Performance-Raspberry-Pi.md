@@ -1,0 +1,1 @@
+This section of the wiki contains information about how to set up your Raspberry Pi and related accessories for the highest possible performance.
