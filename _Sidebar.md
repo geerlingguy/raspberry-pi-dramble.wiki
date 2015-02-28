@@ -8,5 +8,6 @@
 **Networking**
 * [[Networking Setup]]
 
-**High Performance**
+**Hardware**
+* [[Power Consumption]]
 * [[External USB drives]]
