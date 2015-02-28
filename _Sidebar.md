@@ -9,5 +9,6 @@
 * [[Networking Setup]]
 
 **Hardware**
+* [[Tips and Tricks]]
 * [[Power Consumption]]
 * [[External USB drives]]
