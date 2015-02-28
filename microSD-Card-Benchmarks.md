@@ -21,31 +21,39 @@ No-name (C4)        | B+  | 13.37 MB/sec      | 214.55 MB/sec   | TODO        | 
 
 ### `hdparm` buffered/unbuffered
 
-Test(s) performed:
-
 ```
 sudo hdparm -t /dev/mmcblk0
 sudo hdparm -T /dev/mmcblk0
 ```
 
-Rationale: TODO
+Rationale: `hdparm` gives a couple of basic raw throughput stats for reads, both buffered (by the disk/device itself) and cached (which allows the OS to dramatically speed up certain read operations).
+
+Setup:
+
+  1. Install hdparm: `sudo apt-get install -y hdparm`
 
 ### `dd` write
-
-Test(s) performed:
 
 ```
 sudo dd if=/dev/zero of=/drive/output bs=8k count=50k; sudo rm -f /drive/output
 ```
 
-Rationale: TODO
+Rationale: `dd` simply copies data from one place (`if`) to another (`of`). If your filesystem caches are big enough, this is a pretty poor disk speed comparison test. Because of that, make sure that `count` is set to a parameter large enough to cause the OS to actually write data to the drive (e.g. `50k` `8k` blocks ~= 400 MB, which should be able to be cached on a microSD card in a Pi!).
 
 ### `iozone` 4K Random read/write
 
-Test(s) performed:
-
 ```
-./iozone -e -I -a -s 100M -r 4k -r 512k -r 16M -i 0 -i 1 -i 2 [-f /path/to/file]
+iozone -e -I -a -s 100M -r 4k -r 512k -r 16M -i 0 -i 1 -i 2 [-f /path/to/file]
 ```
 
-Rationale: TODO
+Rationale: `iozone` is a very robust filesystem benchmark tool, which does a lot of useful tests that make sure you're getting a broad overview of read and write performance for a variety of block sizes and situations. I like the lower block size random I/O tests especially, because many operations (like logging data, writing a row to an ACID-compliant database, or bulk loading of data) require as fast of small-block-size random I/O as possible.
+
+Most cheap microSD cards, even if rated as being 100MB/sec+ class 10 cards, can't sustain anywhere near that rate when writing random data—especially on the Raspberry Pi's measly data bus. (Note that most of the above benchmarks, when run on a USB 3.0 card reader on my MacBook Air, show 5, 10, or 15 times greater performance in that environment).
+
+Setup:
+
+  1. Download the [latest version](http://www.iozone.org/): `wget http://www.iozone.org/src/current/iozone3_430.tar`
+  2. Expand the tarfile: `cat iozone3_430.tar | tar -x`
+  3. Go into the `src` folder: `cd iozone3_430/src/current`
+  4. Build the executable: `make linux-arm`
+  5. Symlink the executable into your local bin folder: `sudo ln -s iozone /usr/local/bin/iozone`
