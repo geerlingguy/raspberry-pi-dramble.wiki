@@ -1,3 +1,7 @@
+Using an external USB drive (whether a traditional spinning-disk drive, an SSD, or a small flash drive) can help—or hinder—the performance of your Raspberry Pi.
+
+Storing databases or large file shares onto an external drive instead of the internal microSD card can extend the life and performance of the internal card, since most microSD cards are not made to endure the frequent random access and rewriting required by general computing tasks.
+
 ## Format a USB-connected drive on the Raspberry Pi in Raspbian
 
   1. Get the drive's path using `$ sudo fdisk -l`
