@@ -4,10 +4,12 @@ This page will contain a listing of Dramble D8 benchmarks, as run on a Raspberry
 
 Redis in Use? | Page | Req/s
 ------------- | ---- | -----
-No  | Login form | 5.59
-Yes | Login form | 6.00 (7% faster)
+No  | /home page  | 9.97
+Yes | /home page  | 11.82 (17% faster)
 No  | /about page | 8.19
 Yes | /about page | 9.42 (14% faster)
+
+Example benchmark used: `wrk -t4 -c50 -d5 http://pidramble.com/?nocache=true`
 
 **Other benchmarks**
 
