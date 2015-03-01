@@ -5,10 +5,14 @@ Storing databases or large file shares onto an external drive instead of the int
 ## Helpful hints for finding large files and folders
 
   - Find large files (10MB+):
+      ```
       sudo find / -type f -size +10000k -exec ls -lh {} \; | awk '{ print $NF ": " $5 }'
+      ```
 
   - Find the largest folders (in current working directory):
+      ```
       sudo du -hsx * | sort -rh | head -10
+      ```
 
 ## Format a USB-connected drive on the Raspberry Pi in Raspbian
 
