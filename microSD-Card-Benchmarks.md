@@ -12,6 +12,7 @@ SanDisk Ultra Fit (USB) | 2 B | 29.44 MB/s    | 428.07 MB/s     | 21.0 MB/s   | 
 Kingston (C10)      | B+  | 12.57 MB/s        | 244.02 MB/s     | TODO        | 4.25 MB/s    | 0.08 MB/s
 SanDisk Ultra       | B+  | 17.59 MB/s        | 229.54 MB/s     | TODO        | 4.25 MB/s    | 0.76 MB/s
 SanDisk Extreme     | B+  | 18.30 MB/s        | 425.94 MB/s     | TODO        | 6.60 MB/s    | 1.99 MB/s
+SanDisk Extreme     | 2 B | 21.18 MB/s        | 431.37 MB/s     | 28.8 MB/s   | 6.87 MB/s    | 1.95 MB/s
 SanDisk Extreme Pro | 2 B | 18.27 MB/s        | 423.66 MB/s     | TODO        | 6.60 MB/s    | 1.21 MB/s
 Samsung EVO         | 2 B |17.39 MB/s         | 424.32 MB/s     | TODO        | 5.36 MB/s    | 1.06 MB/s
 Transcend Premium 300x | B+ | 17.38 MB/s      | 249.00 MB/s     | TODO        | 4.28 MB/s    | 0.93 MB/s
