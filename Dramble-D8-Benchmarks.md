@@ -9,7 +9,8 @@ Yes | /home page  | 11.82 (17% faster)
 No  | /about page | 8.19
 Yes | /about page | 9.42 (14% faster)
 
-Example benchmark used: `wrk -t4 -c50 -d5 http://pidramble.com/?nocache=true`
+  - Example benchmark used: `wrk -t4 -c50 -d5 http://pidramble.com/?nocache=true`
+  - Performance gain from using Redis as default cache backend: **~15% faster**
 
 **Other benchmarks**
 
