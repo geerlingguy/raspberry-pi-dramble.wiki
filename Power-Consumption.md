@@ -1,4 +1,4 @@
-I use both the Kill A Watt* and the Mini USB Charger Doctor to measure power consumption with the Dramble and individual Raspberry Pis. I will be adding power consumption statistics to this page as time goes on.
+I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00GC9I61I&linkCode=as2&tag=httpwwwmidw06-20&linkId=LZQTTZWYWQFW5Z2M) to measure power consumption with the Dramble and individual Raspberry Pis. I will be adding power consumption statistics to this page as time goes on.
 
 ## Raspberry Pi 2 Baseline
 
@@ -16,5 +16,3 @@ I use both the Kill A Watt* and the Mini USB Charger Doctor to measure power con
 | Idle, 1x USB 64GB SSD | 960 mA (~4.8W) |
 | `ab -n 100 -c 10` (uncached), 1x USB 64GB SSD | 1100 mA (~5.5W) |
 | 400% CPU load, 1x USB 64GB SSD | 1250 mA (~6.25W) |
-
-* Note on the Kill A Watt: As a general reference for the entire cluster, the Kill A Watt is a decent way to monitor consumption over time, but point readings can be wildly inaccurate; most of the time, under light loads, my KAW meter would be reading about 25-50% off what I know the actual power consumption was. See https://github.com/geerlingguy/raspberry-pi-dramble/issues/14.
