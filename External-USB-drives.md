@@ -2,6 +2,14 @@ Using an external USB drive (whether a traditional spinning-disk drive, an SSD, 
 
 Storing databases or large file shares onto an external drive instead of the internal microSD card can extend the life and performance of the internal card, since most microSD cards are not made to endure the frequent random access and rewriting required by general computing tasks.
 
+## Helpful hints for finding large files and folders
+
+  - Find large files (10MB+):
+      sudo find / -type f -size +10000k -exec ls -lh {} \; | awk '{ print $NF ": " $5 }'
+
+  - Find the largest folders (in current working directory):
+      sudo du -hsx * | sort -rh | head -10
+
 ## Format a USB-connected drive on the Raspberry Pi in Raspbian
 
   1. Get the drive's path using `$ sudo fdisk -l`
