@@ -7,6 +7,7 @@ Because of this, I went and purchased over a dozen different cards and have been
 Card Make/Model     | Pi  | `hdparm` buffered | `hdparm` cached | `dd` write  | 4K rand read | 4K rand write
 ------------------- | --- | ----------------- | --------------- | ----------- | ------------ | -------------
 OWC Envoy SSD (USB) | B+  | 23.59 MB/s        | 231.31 MB/s     | TODO        | 4.55 MB/s    | 4.94 MB/s
+OWC Envoy SSD (USB) | 2 B | 30.91 MB/s        | 440.65 MB/s     | 54.8 MB/s   | 6.94 MB/s    | 9.26 MB/s
 SanDisk Ultra Fit (USB) | 2 B | 29.44 MB/s    | 428.07 MB/s     | 21.0 MB/s   | 4.61 MB/s    | 1.04 MB/s
 Kingston (C10)      | B+  | 12.57 MB/s        | 244.02 MB/s     | TODO        | 4.25 MB/s    | 0.08 MB/s
 SanDisk Ultra       | B+  | 17.59 MB/s        | 229.54 MB/s     | TODO        | 4.25 MB/s    | 0.76 MB/s
