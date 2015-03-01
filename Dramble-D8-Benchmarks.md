@@ -6,6 +6,8 @@ Redis in Use? | Page | Req/s
 ------------- | ---- | -----
 No  | Login form | 5.59
 Yes | Login form | 6.00
+No  | /about page | 8.19
+Yes | /about page | 9.42
 
 **Other benchmarks**
 
