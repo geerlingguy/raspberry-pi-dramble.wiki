@@ -1,6 +1,6 @@
 This page will contain a listing of Dramble D8 benchmarks, as run on a Raspberry Pi 2 cluster.
 
-**Redis Caching Benchmarks**
+**Redis caching benchmarks**
 
 Redis in Use? | Page | Req/s
 ------------- | ---- | -----
@@ -11,6 +11,20 @@ Yes | /about page | 9.42 (14% faster)
 
   - Example benchmark used: `wrk -t4 -c50 -d5 http://pidramble.com/?nocache=true`
   - Performance gain from using Redis as default cache backend: **~15% faster**
+
+**MySQL benchmarks**
+
+MySQL DB Location | Type of test | Extra info | Time or Req/s
+----------------- | ------------ | ---------- | -------------
+OWC Envoy USB SSD | Page load    | /          | 11.10 req/s
+OWC Envoy USB SSD | DB export    | 4.5 MB     | 0:02
+OWC Envoy USB SSD | DB import    | 4.5 MB     | 0:05
+SanDisk Ultra Fit USB | Page load    | /          | TODO req/s
+SanDisk Ultra Fit USB | DB export    | 4.5 MB     | TODO
+SanDisk Ultra Fit USB | DB import    | 4.5 MB     | TODO
+
+  - Example benchmark used: `wrk -t4 -c50 -d5 http://pidramble.com/?nocache=true`
+  - Redis caching was enabled for all these tests.
 
 **Other benchmarks**
 
