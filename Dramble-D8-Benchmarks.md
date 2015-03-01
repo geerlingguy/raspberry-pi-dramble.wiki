@@ -19,12 +19,16 @@ MySQL DB Location | Type of test | Extra info | Time or Req/s
 OWC Envoy USB SSD | Page load    | /          | 11.10 req/s
 OWC Envoy USB SSD | DB export    | 4.5 MB     | 0:02
 OWC Envoy USB SSD | DB import    | 4.5 MB     | 0:05
-SanDisk Ultra Fit USB | Page load    | /          | TODO req/s
-SanDisk Ultra Fit USB | DB export    | 4.5 MB     | TODO
-SanDisk Ultra Fit USB | DB import    | 4.5 MB     | TODO
+SanDisk Ultra Fit USB | Page load    | /          | 9.98 req/s
+SanDisk Ultra Fit USB | DB export    | 4.5 MB     | 0:03
+SanDisk Ultra Fit USB | DB import    | 4.5 MB     | 0:10
+SanDisk Extreme microSD | Page load    | /          | 10.15 req/s
+SanDisk Extreme microSD | DB export    | 4.5 MB     | 0:03
+SanDisk Extreme microSD | DB import    | 4.5 MB     | 0:10
 
   - Example benchmark used: `wrk -t4 -c50 -d5 http://pidramble.com/?nocache=true`
   - Redis caching was enabled for all these tests.
+  - Benchmarks all run three times.
 
 **Other benchmarks**
 
