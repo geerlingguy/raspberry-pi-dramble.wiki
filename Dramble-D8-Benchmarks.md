@@ -1,6 +1,15 @@
 This page will contain a listing of Dramble D8 benchmarks, as run on a Raspberry Pi 2 cluster.
 
-TODO: Add tabular data for comparison.
+**Redis Caching Benchmarks**
+
+Redis in Use? | Page | Req/s
+------------- | ---- | -----
+No  | Login form | 5.59
+Yes | Login form | 6.00
+
+**Other benchmarks**
+
+TODO
 
 ## Benchmarks
 
