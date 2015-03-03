@@ -30,6 +30,17 @@ SanDisk Extreme microSD | DB import    | 4.5 MB     | 0:10
   - Redis caching was enabled for all these tests.
   - Benchmarks all run three times.
 
+### Raspberry Pi 2 vs DigitalOcean Droplet Dramble
+
+I used the DO provisioning playbook in `testing/digitalocean/provision.yml` to bootstrap the Dramble on DigitalOcean's SSD-based cloud servers (1GB instances with 1 CPU core, 30GB SSD, and Debian 7 x64). Here is the comparison for uncached page loads, Pi 2 vs. DO:
+
+Dramble location | Requests/second
+---------------- | ---------------
+Raspberry Pi 2 | 15.83
+DigitalOcean Droplets | 25.66 (62% faster)
+
+The Pi 2 cluster really holds its own; the 4 cores can't quite make up for the raw speed of the DO hosts, but it's not too far off!
+
 ### Other benchmarks
 
 TODO
