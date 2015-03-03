@@ -54,7 +54,11 @@ wrk -t4 -c100 -d30 http://pidramble.com/about
 ab -n 10000 -c 100 http://pidramble.com/about
 ```
 
-Rationale: TODO
+**Rationale**: Test the raw throughput of the Nginx reverse proxy. This test should only hit the first Pi, acting as a cache in front of the rest of the stack, and should just be a matter of Nginx serving as many requests per second as possible (typically 1,000+, but this depends mostly on the size of the page in question).
+
+This test does nothing to test the entire infrastructure, as, after the first request is cached by Nginx locally, all the rest of the requests are served from that local cache.
+
+**Current Bottleneck**: Network I/O. If you use a Gigabit adapter, you can push through as many requests/sec that a ~200 Mbps connection can support. If you use the built-in Pi 2 LAN, you can get about 95 Mbps max.
 
 ### Uncached HTTP requests
 
@@ -63,7 +67,9 @@ wrk -t4 -c4 -d10 http://pidramble.com/about?nocache=true
 ab -n 100 -c 10 http://pidramble.com/about?nocache=true
 ```
 
-Rationale: TODO
+**Rationale**: Test the full stack for typical uncached responses. Setting the URL parameter `nocache=true` flags the request as uncachable according to our Nginx proxy/balancer configuration. Requests will be distributed to the three backend webservers, which in turn will load some data from the Redis cache server, and also from the MySQL database server.
+
+**Current Bottleneck**: Pi 2 CPU (specifically PHP processes on the webservers). If you run this test, you'll notice that all the webserver Pis max out their CPU usage almost immediately. The other servers have a tiny bit of load, but nothing major. This is because Drupal 8 is (currently) a pretty CPU-heavy framework that requires a good deal of PHP processing for a standard request (even when using an opcode cache and retrieving data from Redis, which makes requests 10-15% faster than querying through MySQL).
 
 ### Authenticated HTTP requests
 
@@ -71,4 +77,6 @@ Rationale: TODO
 ab -n 100 -c 10 -C "SESSxxxxxxxxxxx=xxxxxxxxxxxx" http://pidramble.com/about
 ```
 
-Rationale: TODO
+**Rationale**: This is the heaviest kind of request possible for a Drupal 8 site. Many sites don't have much authenticated traffic, but if your site does, every request goes through the full stack, and often results in some database writes, reads, potentially some caching layer updates, etc. In all my performance optimization, I was able to squeeze about 15-16 requests/second with a 6 Pi cluster. This number should see a linear increase with the number of webservers added, until resource limits of the cache and database server are reached.
+
+**Current Bottleneck**: CPU (see previous *Uncached HTTP requests* benchmark). However, depending on the modules enabled and functionality provided to authenticated users, the cache or database servers could see more activity. But that is not the current bottleneck with 6 Raspberry Pi 2 nodes.
