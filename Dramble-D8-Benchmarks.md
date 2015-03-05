@@ -46,6 +46,22 @@ DigitalOcean Droplets | 25.66 (62% faster)
 
 The Pi 2 cluster really holds its own; the 4 cores can't quite make up for the raw speed of the single i7 or the set of DO hosts, but it's not too far off, for a CPU-bound benchmark!
 
+### Drupal 7 vs Drupal 8
+
+I'm doing some testing of D7 vs D8 performance, but please note this *strong caveat*: Drupal 8 is still in beta as of this writing, and many performance issues are still undergoing work at this stage. Don't read too much into the following benchmarks/comparisons.
+
+Drupal version | Environment | Requests/second
+-------------- | -------- | ---------------
+Drupal 7 | drupal-dev-vm (uncached simple home page node) | 84.98
+Drupal 8 | drupal-dev-vm (uncached simple home page node) | 15.28
+Drupal 7 | Dramble (uncached simple home page node) | TODO
+Drupal 8 | Dramble (uncached simple home page node) | TODO
+
+**Benchmarks used**:
+
+  - `$ wrk -t4 -c48 -d10 http://drupaltest.dev/` (For less-optimized-than-the-dramble [drupal-dev-vm](https://github.com/geerlingguy/drupal-dev-vm)).
+  - `$ wrk -t4 -c48 -d10 http://pidramble.com/` (For Dramble on the Pis).
+
 ### Other benchmarks
 
 TODO
