@@ -7,6 +7,7 @@
 * [[Network the Raspberry Pis]]
 * [[Test Ansible configuration]]
 * [[Provision the Raspberry Pis]]
+* [[Deploy Drupal to the Raspberry Pis]]
 
 **Benchmarks**
 * [[microSD Card Benchmarks]]
