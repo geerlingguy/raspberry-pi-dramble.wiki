@@ -1,3 +1,7 @@
+Here's the overall cluster architecture we're targeting:
+
+<p align="center"><img src="https://raw.githubusercontent.com/geerlingguy/raspberry-pi-dramble/master/images/raspberry-pi-dramble-lemp-redis-architecture.png" alt="Raspberry Pi Dramble - Server Architecture Diagram" /></p>
+
 Once all the Pis are online and operational, all you need to do to get them provisioned is run the command below (in the root directory of this project), then sit back for a few minutes while all the software is installed and configured (note that you may need to run `ansible-galaxy -r playbooks/requirements.txt` to install Ansible role dependencies if they're not already on your system):
 
     $ ansible-playbook -i inventory main.yml
