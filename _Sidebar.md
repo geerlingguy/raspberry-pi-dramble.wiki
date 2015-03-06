@@ -3,6 +3,7 @@
 **Setup**
 * [[Base Raspbian Image]]
 * [[Preparing the Raspberry Pis]]
+* [[Rack the Raspberry Pis]]
 
 **Benchmarks**
 * [[microSD Card Benchmarks]]
