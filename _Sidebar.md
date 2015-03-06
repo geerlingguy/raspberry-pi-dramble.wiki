@@ -1,7 +1,7 @@
 [[Home]]
 
 **Hardware and Parts**
-* [[Raspberry Pi and Accessories]]
+* [[Raspberry Pis and Accessories]]
 * [[Other Necessities]]
 * [[Recommended Extras]]
 
