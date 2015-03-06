@@ -4,6 +4,7 @@
 * [[Build Diet Raspbian Image]]
 * [[Prepare the Raspberry Pis]]
 * [[Rack the Raspberry Pis]]
+* [[Network the Raspberry Pis]]
 
 **Benchmarks**
 * [[microSD Card Benchmarks]]
