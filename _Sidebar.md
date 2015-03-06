@@ -4,6 +4,7 @@
 * [[Raspberry Pis and Accessories]]
 * [[Other Necessities]]
 * [[Recommended Extras]]
+* [[Tips and Tricks]]
 
 **Setup**
 * [[Build Diet Raspbian Image]]
@@ -18,11 +19,8 @@
 * [[microSD Card Benchmarks]]
 * [[Networking Benchmarks]]
 * [[Dramble D8 Benchmarks]]
+* [[External USB drives]]
+* [[Power Consumption]]
 
 **Networking**
 * [[Networking Setup]]
-
-**Hardware**
-* [[Tips and Tricks]]
-* [[Power Consumption]]
-* [[External USB drives]]
