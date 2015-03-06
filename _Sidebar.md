@@ -1,5 +1,8 @@
 [[Home]]
 
+**Setup**
+* [[Base Raspbian Image]]
+
 **Benchmarks**
 * [[microSD Card Benchmarks]]
 * [[Networking Benchmarks]]
