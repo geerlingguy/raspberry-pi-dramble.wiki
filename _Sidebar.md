@@ -5,6 +5,7 @@
 * [[Prepare the Raspberry Pis]]
 * [[Rack the Raspberry Pis]]
 * [[Network the Raspberry Pis]]
+* [[Test Ansible configuration]]
 
 **Benchmarks**
 * [[microSD Card Benchmarks]]
