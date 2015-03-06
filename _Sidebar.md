@@ -1,8 +1,8 @@
 [[Home]]
 
 **Setup**
-* [[Base Raspbian Image]]
-* [[Preparing the Raspberry Pis]]
+* [[Build `diet-raspbian` Image]]
+* [[Prepare the Raspberry Pis]]
 * [[Rack the Raspberry Pis]]
 
 **Benchmarks**
