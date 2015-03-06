@@ -1,5 +1,10 @@
 [[Home]]
 
+**Hardware and Parts**
+* [[Raspberry Pi and Accessories]]
+* [[Other Necessities]]
+* [[Recommended Extras]]
+
 **Setup**
 * [[Build Diet Raspbian Image]]
 * [[Prepare the Raspberry Pis]]
