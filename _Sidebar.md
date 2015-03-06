@@ -21,6 +21,3 @@
 * [[Dramble D8 Benchmarks]]
 * [[External USB drives]]
 * [[Power Consumption]]
-
-**Networking**
-* [[Networking Setup]]
