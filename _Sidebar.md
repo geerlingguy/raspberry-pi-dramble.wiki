@@ -1,7 +1,7 @@
 [[Home]]
 
 **Setup**
-* [[Build diet-raspbian Image]]
+* [[Build Diet Raspbian Image]]
 * [[Prepare the Raspberry Pis]]
 * [[Rack the Raspberry Pis]]
 
