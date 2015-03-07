@@ -3,7 +3,7 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 ## Raspberry Pi 2 Baseline
 
 | Pi State | Power Consumption |
-| ---------- | ----------- | ------------ |
+| -------- | ----------------- |
 | Idle | 420 mA (2.1W) |
 | `ab -n 100 -c 10` (uncached) | 900-1200 mA (~4.5W) |
 | 400% CPU load | 800-1100 mA (~4W) |
@@ -11,8 +11,18 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 ## Raspberry Pi 2 with external USB 3.0 SSD
 
 | Pi State | Power Consumption |
-| ---------- | ----------- |
+| -------- | ----------------- |
 | Powering on, 1x USB 64GB SSD | 900-1400 mA (~4.5W) |
 | Idle, 1x USB 64GB SSD | 960 mA (~4.8W) |
 | `ab -n 100 -c 10` (uncached), 1x USB 64GB SSD | 1100 mA (~5.5W) |
 | 400% CPU load, 1x USB 64GB SSD | 1250 mA (~6.25W) |
+
+## Other Raspberry Pi models
+
+| Pi Model | Pi State                        | Power Consumption |
+| -------- | ------------------------------- | ----------------- |
+| B+       | Power off (plugged in)          | 20-30 mA (0.1W)   |
+| B+       | Idle                            | 230-240 mA (1.2W) |
+| B+       | Idle, with 802.11n WiFi adapter | 300-320 mA (1.5W) |
+| A+       | Idle                            | TODO              |
+| A+       | Idle, with 802.11n WiFi adapter | 240-260 mA (1.2W) |
