@@ -1,0 +1,1 @@
+This is the home page of the Raspberry Pi Dramble Wiki. Please view the project's README or browse the Wiki's sections in the sidebar.
