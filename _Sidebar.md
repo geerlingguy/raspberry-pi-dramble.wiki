@@ -4,6 +4,7 @@
 * [[Raspberry Pis and Accessories]]
 * [[Other Necessities]]
 * [[Recommended Extras]]
+* [[RGB LEDs controlled via GPIO]]
 * [[Tips and Tricks]]
 
 **Setup**
