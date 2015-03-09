@@ -40,4 +40,4 @@ Ansible then copies these scripts into the user's path as executables on each of
 
 Here's a video of the LEDs in action (click the image to watch on YouTube):
 
-<p align="center">[<img src="http://img.youtube.com/vi/rRJQiHydVG4/0.jpg" alt="Raspberry Pi Dramble RGB LEDs in action" />](http://www.youtube.com/watch?v=rRJQiHydVG4)</p>
+<p align="center"><a href="http://www.youtube.com/watch?v=rRJQiHydVG4"><img src="http://img.youtube.com/vi/rRJQiHydVG4/0.jpg" alt="Raspberry Pi Dramble RGB LEDs in action" /></a></p>
