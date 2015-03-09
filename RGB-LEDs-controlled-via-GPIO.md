@@ -37,3 +37,7 @@ See the scripts in the repository:
   - [fade - fade a color in and out for a 'breathing' effect](https://github.com/geerlingguy/raspberry-pi-dramble/blob/dfe8b763513566e664506ee06378b261673ab831/playbooks/roles/leds/templates/fade.j2)
 
 Ansible then copies these scripts into the user's path as executables on each of the Dramble servers, so Ansible playbooks can call them with something as simple as `command: rgb red` to switch the LED to 'red' mode, or `command: rgb off` to switch the LED off.
+
+Here's a video of the LEDs in action:
+
+[![Raspberry Pi Dramble RGB LEDs in action](http://img.youtube.com/vi/rRJQiHydVG4/0.jpg)](http://www.youtube.com/watch?v=rRJQiHydVG4)
