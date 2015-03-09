@@ -38,6 +38,6 @@ See the scripts in the repository:
 
 Ansible then copies these scripts into the user's path as executables on each of the Dramble servers, so Ansible playbooks can call them with something as simple as `command: rgb red` to switch the LED to 'red' mode, or `command: rgb off` to switch the LED off.
 
-Here's a video of the LEDs in action:
+Here's a video of the LEDs in action (click the image to watch on YouTube):
 
-[![Raspberry Pi Dramble RGB LEDs in action](http://img.youtube.com/vi/rRJQiHydVG4/0.jpg)](http://www.youtube.com/watch?v=rRJQiHydVG4)
+<p align="center">[![Raspberry Pi Dramble RGB LEDs in action](http://img.youtube.com/vi/rRJQiHydVG4/0.jpg)](http://www.youtube.com/watch?v=rRJQiHydVG4)</p>
