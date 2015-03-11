@@ -24,7 +24,7 @@ To deploy this update, run the same command as above, but pass in the new `drupa
 
 Reload `http://pidramble.com/` again, and this time, you should see the site looking a lot nicer, using Drupal's Bartik theme and some default home page content. If you log in, you'll notice the configuration in `1.0.1` of the `demo-drupal-8` project has been applied, and the site should be ready to use for simple content management.
 
-> Note: Because Drupal 8.0.x is in active pre-release development. The instructions here guide you through deploying Drupal 8.0.x beta 6. As time goes on, the default and update versions of the `demo-drupal-8` project will be updated as necessary for demonstration purposes.
+> Note: Because Drupal 8.0.x is in active pre-release development. The instructions here guide you through deploying a site running Drupal 8.0.x beta 7. As time goes on, the default and update versions of the `demo-drupal-8` project will be updated as necessary for demonstration purposes.
 
 ## Enabling Redis caching
 
