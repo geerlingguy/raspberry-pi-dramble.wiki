@@ -2,7 +2,7 @@ The following is a list of all the essential components of the Dramble, along wi
 
 Item | Qty. | Price | Purpose
 ---- | ---- | ----- | -------
-[Raspberry Pi 2 Model B](http://www.microcenter.com/product/443781/Raspberry_Pi_2_Model_B) | $34.99 | 6 | To run Drupal.
+[Raspberry Pi 2 Model B](http://www.microcenter.com/product/443781/Raspberry_Pi_2_Model_B) | 6 | $34.99 | To run Drupal.
 [50W 6-port USB desktop charger](http://www.amazon.com/gp/product/B00KHP6UVQ/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00KHP6UVQ&linkCode=as2&tag=httpwwwmidw06-20&linkId=YEKQEOUTP3WTLSJJ) | 1 | $19.99 | Provide adequate power for the Dramble.
 [6-pack micro USB cables](http://www.amazon.com/gp/product/B00N8VHW72/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00N8VHW72&linkCode=as2&tag=httpwwwmidw06-20&linkId=63VSGWYRPJFO4IZO) | 1 | $9.99 | Connect the charger to the Pis.
 [16GB SanDisk Extreme microSD card](http://www.amazon.com/gp/product/B00M55BX3G/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00M55BX3G&linkCode=as2&tag=httpwwwmidw06-20&linkId=J6BZWUNLYSW2EBST) | 6 | $14.99 | Storage for each Pi.<sup>1</sup>
