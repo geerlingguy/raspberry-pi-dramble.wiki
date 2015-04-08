@@ -7,6 +7,9 @@ Onboard LAN | B+  | 2.69 MB/s  | 2.66 MB/s     | 3.43 MB/s   | 94.4 Mbps
 Onboard LAN | 2 B | 8.54 MB/s  | 7.77 MB/s     | 9.12 MB/s   | 94.8 Mbps
 USB3 GigE   | B+  | 6.32 MB/s  | 2.95 MB/s     | 3.44 MB/s   | 222 Mbps
 USB3 GigE   | 2 B | 6.11 MB/s  | 8.39 MB/s     | 6.36 MB/s   | 214 Mbps
+MBA GigE*    | (Mac) | 11.15 MB/s | 90.38 MB/s  | 90.35 MB/s  | 923 Mbps
+
+(Macbook Air benchmark added for simple comparison... just to show how far the Pi can go from here. Hopefully by the Pi 3 we'll see onboard Gigabit Ethernet!)
 
 ## Benchmarks
 
