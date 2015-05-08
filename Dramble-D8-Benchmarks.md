@@ -1,13 +1,13 @@
 This page will contain a listing of Dramble D8 benchmarks, as run on a Raspberry Pi 2 cluster.
 
+Unless otherwise stated, the benchmarks were run using **Drupal 8 beta 7**.
+
 ### Redis caching benchmarks
 
 Redis in Use? | Page | Req/s
 ------------- | ---- | -----
-No  | /home page  | 9.97
-Yes | /home page  | 11.82 (17% faster)
-No  | /about page | 8.19
-Yes | /about page | 9.42 (14% faster)
+No  | / page  | 9.97
+Yes | / page  | 11.82 (17% faster)
 
   - Example benchmark used: `wrk -t4 -c50 -d5 http://pidramble.com/?nocache=true`
   - Performance gain from using Redis as default cache backend: **~15% faster**
@@ -62,17 +62,13 @@ Drupal 8 | Dramble (uncached simple home page node) | TODO
   - `$ wrk -t4 -c48 -d10 http://drupaltest.dev/` (For less-optimized-than-the-dramble [drupal-dev-vm](https://github.com/geerlingguy/drupal-dev-vm)).
   - `$ wrk -t4 -c48 -d10 http://pidramble.com/` (For Dramble on the Pis).
 
-### Other benchmarks
-
-TODO
-
 ## Example benchmarks
 
 ### Cached HTTP requests
 
 ```
-wrk -t4 -c100 -d30 http://pidramble.com/about
-ab -n 10000 -c 100 http://pidramble.com/about
+wrk -t4 -c100 -d30 http://pidramble.com/
+ab -n 10000 -c 100 http://pidramble.com/
 ```
 
 **Rationale**: Test the raw throughput of the Nginx reverse proxy. This test should only hit the first Pi, acting as a cache in front of the rest of the stack, and should just be a matter of Nginx serving as many requests per second as possible (typically 1,000+, but this depends mostly on the size of the page in question).
@@ -84,8 +80,8 @@ This test does nothing to test the entire infrastructure, as, after the first re
 ### Uncached HTTP requests
 
 ```
-wrk -t4 -c4 -d10 http://pidramble.com/about?nocache=true
-ab -n 100 -c 10 http://pidramble.com/about?nocache=true
+wrk -t4 -c4 -d10 http://pidramble.com/?nocache=true
+ab -n 100 -c 10 http://pidramble.com/?nocache=true
 ```
 
 **Rationale**: Test the full stack for typical uncached responses. Setting the URL parameter `nocache=true` flags the request as uncachable according to our Nginx proxy/balancer configuration. Requests will be distributed to the three backend webservers, which in turn will load some data from the Redis cache server, and also from the MySQL database server.
@@ -95,7 +91,7 @@ ab -n 100 -c 10 http://pidramble.com/about?nocache=true
 ### Authenticated HTTP requests
 
 ```
-ab -n 100 -c 10 -C "SESSxxxxxxxxxxx=xxxxxxxxxxxx" http://pidramble.com/about
+ab -n 100 -c 10 -C "SESSxxxxxxxxxxx=xxxxxxxxxxxx" http://pidramble.com/
 ```
 
 **Rationale**: This is the heaviest kind of request possible for a Drupal 8 site. Many sites don't have much authenticated traffic, but if your site does, every request goes through the full stack, and often results in some database writes, reads, potentially some caching layer updates, etc. In all my performance optimization, I was able to squeeze about 15-16 requests/second with a 6 Pi cluster. This number should see a linear increase with the number of webservers added, until resource limits of the cache and database server are reached.
