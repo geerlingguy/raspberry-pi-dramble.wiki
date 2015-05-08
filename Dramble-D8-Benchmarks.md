@@ -2,12 +2,13 @@ This page will contain a listing of Dramble D8 benchmarks, as run on a Raspberry
 
 Unless otherwise stated, the benchmarks were run using **Drupal 8 beta 7**.
 
-### Redis caching benchmarks
+### General Drupal 8 benchmarks
 
-Redis in Use? | Page | Req/s
-------------- | ---- | -----
-No  | / page  | 9.97
-Yes | / page  | 11.82 (17% faster)
+Drupal Version | Redis in Use? | Page | Req/s
+-------------- | ------------- | ---- | -----
+Drupal 8 beta7 | No  | `/` page  | 9.97
+Drupal 8 beta7 | Yes | `/` page  | 11.82 (17% faster)
+Drupal 8 beta10 | No | `/` page | TODO
 
   - Example benchmark used: `wrk -t4 -c50 -d5 http://pidramble.com/?nocache=true`
   - Performance gain from using Redis as default cache backend: **~15% faster**
