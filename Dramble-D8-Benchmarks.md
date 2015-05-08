@@ -28,7 +28,6 @@ SanDisk Extreme microSD | DB export    | 4.5 MB     | 0:03
 SanDisk Extreme microSD | DB import    | 4.5 MB     | 0:10
 
   - Example benchmark used: `wrk -t4 -c50 -d5 http://pidramble.com/?nocache=true`
-  - Redis caching was enabled for all these tests.
   - Benchmarks all run three times.
 
 ### Raspberry Pi 2 vs MacBook Air vs DigitalOcean
@@ -85,7 +84,7 @@ wrk -t4 -c4 -d10 http://pidramble.com/?nocache=true
 ab -n 100 -c 10 http://pidramble.com/?nocache=true
 ```
 
-**Rationale**: Test the full stack for typical uncached responses. Setting the URL parameter `nocache=true` flags the request as uncachable according to our Nginx proxy/balancer configuration. Requests will be distributed to the three backend webservers, which in turn will load some data from the Redis cache server, and also from the MySQL database server.
+**Rationale**: Test the full stack for typical uncached responses. Setting the URL parameter `nocache=true` flags the request as uncachable according to our Nginx proxy/balancer configuration. Requests will be distributed to the backend webservers, which in turn will load some data from the MySQL database server.
 
 **Current Bottleneck**: Pi 2 CPU (specifically PHP processes on the webservers). If you run this test, you'll notice that all the webserver Pis max out their CPU usage almost immediately. The other servers have a tiny bit of load, but nothing major. This is because Drupal 8 is (currently) a pretty CPU-heavy framework that requires a good deal of PHP processing for a standard request (even when using an opcode cache and retrieving data from Redis, which makes requests 10-15% faster than querying through MySQL).
 
