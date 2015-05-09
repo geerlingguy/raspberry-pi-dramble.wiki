@@ -6,10 +6,10 @@ Unless otherwise stated, the benchmarks were run using **Drupal 8 beta 7**.
 
 Drupal Version | Notes | Page | Req/s
 -------------- | ------------- | ---- | -----
-Drupal 8 beta7 | Minimal profile defaults | `/` page  | 9.97
-Drupal 8 beta7 | Redis enabled | `/` page  | 11.82 (17% faster)
-Drupal 8 beta10 | Minimal profile defaults | `/` page | 143.56
-Drupal 8 beta10 | Minimal profile defaults, authenticated | `/` page | 114.90
+D8 beta7 | Minimal profile | `/` page  | 9.97
+D8 beta7 | Minimal profile, Redis | `/` page  | 11.82 (17% faster)
+D8 beta10 | Minimal profile | `/` page | 143.56
+D8 beta10 | Minimal profile, authenticated | `/` page | 114.90
 
   - Example benchmark used (non-auth requests): `wrk -t4 -c48 -d10 http://pidramble.com/?nocache=true`
   - Example benchmark used (authed requests): `ab -n 750 -c 10 -C "SESS1234:XYZ" http://pidramble.com/?nocache=true`
