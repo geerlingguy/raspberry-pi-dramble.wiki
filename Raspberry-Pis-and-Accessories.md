@@ -9,6 +9,7 @@ Item | Qty. | Price | Purpose
 [8-port unmanaged Gigabit network switch](http://www.amazon.com/gp/product/B001QUA6RA/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B001QUA6RA&linkCode=as2&tag=httpwwwmidw06-20&linkId=24SPP5YZJR6KK7GH) | 1 | $29.99 | To build a high-speed private network.
 [Raspberry Pi B+ Stackable Case Triplestack](http://www.ebay.com/itm/271648357906) | 1 | $24.50 | To hold the Pis.
 [Raspberry Pi B+ Case, Stackable - Additional Level](http://www.ebay.com/itm/271614825269) | 3 | $5.50 | To hold the Pis.
-**TOTAL** | = | **$400.85** |
+[14" Black Tactical Weatherproof Case](http://www.mcmelectronics.com/product/22-24145) | 1 | $24.99 | To make the entire setup transportable.
+**TOTAL** | = | **$425.84** |
 
 <sup>1</sup>Why use a more expensive card like the SanDisk Extreme when any old microSD card would suffice? Well, the microSD card you use can have a *huge* impact on the overall performance of the cluster—especially for applications that need fast small-file random write performance, like MySQL!
