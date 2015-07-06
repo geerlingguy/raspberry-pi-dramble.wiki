@@ -25,3 +25,7 @@ To deploy this update, run the same command as above, but pass in the new `drupa
 Reload `http://pidramble.com/` again, and this time, you should see the site looking a lot nicer, using Drupal's Bartik theme and some default home page content. If you log in, you'll notice the configuration in the newer version of the `demo-drupal-8` project has been applied, and the site should be ready to use for simple content management.
 
 > Note: Because Drupal 8.0.x is in active pre-release development. The instructions here guide you through deploying a site running Drupal 8.0.x beta 10. As time goes on, the default and update versions of the `demo-drupal-8` project will be updated as necessary for demonstration purposes.
+
+## Deploy Drupal 8 HEAD instead of the demo project
+
+If you'd like to deploy Drupal 8 HEAD to your Dramble rather than the demonstration project, you can uncomment the commented lines at the end of `playbooks/drupal/vars/main.yml`, which will switch the Git repository and set the correct Drupal version and install profile.
