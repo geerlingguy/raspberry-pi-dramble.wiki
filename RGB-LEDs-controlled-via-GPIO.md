@@ -35,6 +35,7 @@ See the scripts in the repository:
   - [rgb - for setting one of the RGB colors](https://github.com/geerlingguy/raspberry-pi-dramble/blob/dfe8b763513566e664506ee06378b261673ab831/playbooks/roles/leds/templates/rgb.j2)
   - [colors - for setting arbitrary colors using PWM](https://github.com/geerlingguy/raspberry-pi-dramble/blob/dfe8b763513566e664506ee06378b261673ab831/playbooks/roles/leds/templates/colors.j2)
   - [fade - fade a color in and out for a 'breathing' effect](https://github.com/geerlingguy/raspberry-pi-dramble/blob/dfe8b763513566e664506ee06378b261673ab831/playbooks/roles/leds/templates/fade.j2)
+  - [led-log-monitor - for toggling an LED on each write to Nginx's access log](https://github.com/geerlingguy/raspberry-pi-dramble/blob/master/playbooks/roles/leds/templates/led-log-monitor.j2)
 
 Ansible then copies these scripts into the user's path as executables on each of the Dramble servers, so Ansible playbooks can call them with something as simple as `command: rgb red` to switch the LED to 'red' mode, or `command: rgb off` to switch the LED off.
 
