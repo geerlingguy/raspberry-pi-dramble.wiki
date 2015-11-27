@@ -21,8 +21,13 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 
 | Pi Model | Pi State                        | Power Consumption |
 | -------- | ------------------------------- | ----------------- |
-| B+       | Power off (plugged in)          | 20-30 mA (0.1W)   |
-| B+       | Idle                            | 230-240 mA (1.2W) |
-| B+       | Idle, with 802.11n WiFi adapter | 300-320 mA (1.5W) |
 | A+       | Idle                            | TODO              |
 | A+       | Idle, with 802.11n WiFi adapter | 240-260 mA (1.2W) |
+| B+       | Idle                            | 230-240 mA (1.2W) |
+| B+       | Idle, with 802.11n WiFi adapter | 300-320 mA (1.5W) |
+| model 2 B | Idle                           | 420 mA (2.1W)     |
+| model 2 B | Idle, with 802.11n WiFi adapter| TODO              |
+| Zero     | Idle                            | 60-70 mA (0.1W)   |
+| Zero     | Idle, with 802.11n WiFi adapter | TODO              |
+
+Also, as a point of reference, when you power off a Raspberry Pi (any model), it typically uses 20-30 mA (0.1W) until you physically disconnect the power.
