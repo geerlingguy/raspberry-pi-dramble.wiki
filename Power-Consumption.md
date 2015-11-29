@@ -33,8 +33,8 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 | model 2 B | BYODKM, boot, USB WiFi         | TODO              |
 | model 2 B | BYODKM, idle                   | TODO              |
 | Zero     | Bare, idle                      | 65 mA (0.3W)      |
-| Zero     | Bare, idle, USB WiFi            | 120 mA (0.6W)     |
 | Zero     | Bare, boot                      | 140 mA (0.7W)     |
+| Zero     | Bare, idle, USB WiFi            | 240 mA (0.6W)     |
 | Zero     | BYODKM, idle, USB WiFi          | 620 mA (2.1W)     |
 | Zero     | BYODKM, boot, USB WiFi          | 800 mA (2.7W)     |
 
