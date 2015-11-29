@@ -35,7 +35,7 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 | Zero     | Bare, idle, HDMI off            | 40 mA (0.2W)      |
 | Zero     | Bare, idle                      | 65 mA (0.3W)      |
 | Zero     | Bare, boot                      | 140 mA (0.7W)     |
-| Zero     | Bare, idle, USB WiFi            | 240 mA (0.6W)     |
+| Zero     | Bare, idle, HDMI off, USB WiFi  | 130 mA (0.7W)     |
 | Zero     | BYODKM, idle, USB WiFi          | 620 mA (2.1W)     |
 | Zero     | BYODKM, boot, USB WiFi          | 800 mA (2.7W)     |
 
