@@ -21,21 +21,21 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 
 | Pi Model | Pi State                        | Power Consumption |
 | -------- | ------------------------------- | ----------------- |
-| A+       | Bare, idle                      | 180-240 mA (1W)   |
-| A+       | Bare, idle, USB WiFi adapter    | 240-260 mA (1.2W) |
-| A+       | Bare, max boot current          | TODO              |
-| B+       | Bare, idle                      | 230-240 mA (1.2W) |
-| B+       | Bare, idle, USB WiFi adapter    | 300-320 mA (1.5W) |
-| B+       | Bare, max boot current          | TODO              |
+| A+       | Bare, idle                      | 220 mA (1W)   |
+| A+       | Bare, idle, USB WiFi            | 250 mA (1.2W) |
+| A+       | Bare, boot                      | TODO              |
+| B+       | Bare, idle                      | 240 mA (1.2W)     |
+| B+       | Bare, idle, USB WiFi            | 320 mA (1.5W)     |
+| B+       | Bare, boot                      | TODO              |
 | model 2 B | Bare, idle                     | 420 mA (2.1W)     |
-| model 2 B | Bare, idle, USB WiFi adapter   | 480 mA (2.4W)     |
-| model 2 B | Bare, max boot current         | TODO              |
-| model 2 B | BYODKM, max boot current       | TODO              |
+| model 2 B | Bare, idle, USB WiFi           | 480 mA (2.4W)     |
+| model 2 B | Bare, boot                     | TODO              |
+| model 2 B | BYODKM, boot, USB WiFi         | TODO              |
 | model 2 B | BYODKM, idle                   | TODO              |
-| Zero     | Bare, idle                      | 60-70 mA (0.3W)   |
-| Zero     | Bare, idle, USB WiFi adapter    | 120 mA (0.6W)     |
-| Zero     | Bare, max boot current          | 140 mA (0.7W)     |
-| Zero     | BYODKM, max boot current        | 620 mA (2.7W)     |
+| Zero     | Bare, idle                      | 65 mA (0.3W)      |
+| Zero     | Bare, idle, USB WiFi            | 120 mA (0.6W)     |
+| Zero     | Bare, boot                      | 140 mA (0.7W)     |
+| Zero     | BYODKM, boot, USB WiFi          | 800 mA (2.7W)     |
 | Zero     | BYODKM, idle                    | 420 mA (2.1W)     |
 
 Also, as a point of reference, when you power off a Raspberry Pi (any model), it typically uses 20-30 mA (0.1W) until you physically disconnect the power.
