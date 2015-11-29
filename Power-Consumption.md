@@ -36,7 +36,7 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 | Zero     | BYODKM, idle, USB WiFi          | 620 mA (2.1W)     |
 | Zero     | BYODKM, boot, USB WiFi          | 800 mA (2.7W)     |
 | A+       | Bare, idle, HDMI off            | 55 mA (0.3W)      |
-| A+       | Bare, idle                      | 75 mA (0.3W)      |
+| A+       | Bare, idle                      | 80 mA (0.3W)      |
 | A+       | Bare, idle, HDMI off, USB WiFi  | 200 mA (1W)       |
 
 Also, as a point of reference, when you power off a Raspberry Pi (any model), it typically uses 20-30 mA (0.1W) until you physically disconnect the power.
