@@ -60,4 +60,4 @@ Setup:
   2. Expand the tarfile: `cat iozone3_434.tar | tar -x`
   3. Go into the `src` folder: `cd iozone3_434/src/current`
   4. Build the executable: `make linux-arm`
-  5. Symlink the executable into your local bin folder: `sudo ln -s iozone /usr/local/bin/iozone`
+  5. Symlink the executable into your local bin folder: `sudo ln -s /home/pi/iozone_434/src/current/iozone /usr/local/bin/iozone`
