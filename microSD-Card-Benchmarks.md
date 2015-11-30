@@ -15,7 +15,7 @@ SanDisk Extreme     | B+  | 18.30 MB/s        | 425.94 MB/s     | TODO        | 
 SanDisk Extreme     | 2 B | 21.18 MB/s        | 431.37 MB/s     | 28.8 MB/s   | 6.87 MB/s    | 1.95 MB/s
 SanDisk Extreme Pro | 2 B | 18.27 MB/s        | 423.66 MB/s     | TODO        | 6.60 MB/s    | 1.21 MB/s
 Samsung EVO         | 2 B | 17.39 MB/s        | 424.32 MB/s     | TODO        | 5.36 MB/s    | 1.06 MB/s
-Samsung EVO+        | 2 B | 18.45 MB/s        | 406.04 MB/s     | TODO        | TODO         | TODO
+Samsung EVO+        | 2 B | 18.45 MB/s        | 518.28 MB/s     | 22.1 MB/s   | TODO         | TODO
 PNY Turbo (C10 90MB/s) | 2 B | 17.46 MB/s     | 403.46 MB/s     | 15.2 MB/s   | 6.25 MB/s    | 0.62 MB/s
 Transcend Premium 300x | B+ | 17.38 MB/s      | 249.00 MB/s     | TODO        | 4.28 MB/s    | 0.93 MB/s
 Transcend Premium 300x | 2 B | 17.58 MB/s     | 432.48 MB/s     | TODO        | 5.51 MB/s    | 0.99 MB/s
@@ -42,7 +42,7 @@ Setup:
 sudo dd if=/dev/zero of=/drive/output bs=8k count=50k; sudo rm -f /drive/output
 ```
 
-Rationale: `dd` simply copies data from one place (`if`) to another (`of`). If your filesystem caches are big enough, this is a pretty poor disk speed comparison test. Because of that, make sure that `count` is set to a parameter large enough to cause the OS to actually write data to the drive (e.g. `50k` `8k` blocks ~= 400 MB, which should be able to be cached on a microSD card in a Pi!).
+Rationale: `dd` simply copies data from one place (`if`) to another (`of`). If your filesystem caches are big enough, this is a pretty poor disk speed comparison test. Because of that, make sure that `count` is set to a parameter large enough to cause the OS to actually write data to the drive (e.g. `50k` `8k` blocks ~= 400 MB, which shouldn't be able to be cached on a microSD card in a Pi!.
 
 ### `iozone` 4K Random read/write
 
@@ -56,8 +56,8 @@ Most cheap microSD cards, even if rated as being 100MB/sec+ class 10 cards, can'
 
 Setup:
 
-  1. Download the [latest version](http://www.iozone.org/): `wget http://www.iozone.org/src/current/iozone3_430.tar`
-  2. Expand the tarfile: `cat iozone3_430.tar | tar -x`
-  3. Go into the `src` folder: `cd iozone3_430/src/current`
+  1. Download the [latest version](http://www.iozone.org/): `wget http://www.iozone.org/src/current/iozone3_434.tar`
+  2. Expand the tarfile: `cat iozone3_434.tar | tar -x`
+  3. Go into the `src` folder: `cd iozone3_434/src/current`
   4. Build the executable: `make linux-arm`
   5. Symlink the executable into your local bin folder: `sudo ln -s iozone /usr/local/bin/iozone`
