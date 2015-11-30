@@ -21,9 +21,6 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 
 | Pi Model | Pi State                        | Power Consumption |
 | -------- | ------------------------------- | ----------------- |
-| B+       | Bare, idle                      | 240 mA (1.2W)     |
-| B+       | Bare, idle, USB WiFi            | 320 mA (1.5W)     |
-| B+       | Bare, boot                      | TODO              |
 | model 2 B | Bare, idle                     | 420 mA (2.1W)     |
 | model 2 B | Bare, idle, USB WiFi           | 480 mA (2.4W)     |
 | model 2 B | Bare, boot                     | TODO              |
@@ -39,5 +36,8 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 | A+       | Bare, idle, HDMI off            | 55 mA (0.3W)      |
 | A+       | Bare, idle                      | 80 mA (0.4W)      |
 | A+       | Bare, idle, HDMI off, USB WiFi  | 200 mA (1W)       |
+| B+       | Bare, idle                      | 240 mA (1.2W)     |
+| B+       | Bare, idle, USB WiFi            | 320 mA (1.5W)     |
+| B+       | Bare, boot                      | TODO              |
 
 Also, as a point of reference, when you power off a Raspberry Pi (any model), it typically uses 20-30 mA (0.1W) until you physically disconnect the power.
