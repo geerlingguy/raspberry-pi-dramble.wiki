@@ -26,7 +26,7 @@ For the below power tests, stock Rasbpian Lite was installed, and the measuremen
 | model 2 B | HDMI off, LEDs off            | TODO              |
 | model 2 B | HDMI off, LEDs off, USB WiFi  | TODO              |
 | Zero      | HDMI off, LED off             | 80 mA (0.4W)      |
-| Zero      | HDMI off, LED off, USB WiFi   | TODO              |
+| Zero      | HDMI off, LED off, USB WiFi   | 120 mA (0.7W)     |
 | B+        | HDMI off, LEDs off            | TODO              |
 | B+        | HDMI off, LEDs off, USB WiFi  | TODO              |
 | A+        | HDMI off, LEDs off            | 80 mA (0.4W)      |
