@@ -1,4 +1,4 @@
-I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00GC9I61I&linkCode=as2&tag=httpwwwmidw06-20&linkId=LZQTTZWYWQFW5Z2M) to measure power consumption with the Dramble and individual Raspberry Pis. I will be adding power consumption statistics to this page as time goes on.
+I use the [PowerJive USB Power Meter](http://www.amazon.com/gp/product/B013FANC9W) to measure power consumption with the Dramble and individual Raspberry Pis. I will be adding power consumption statistics to this page as time goes on.
 
 ## Raspberry Pi 2 Baseline
 
