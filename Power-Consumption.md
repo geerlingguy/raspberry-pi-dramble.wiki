@@ -29,7 +29,7 @@ For the below power tests, stock Rasbpian Lite was installed, and the measuremen
 | Zero      | HDMI off, LED off, USB WiFi   | TODO              |
 | B+        | HDMI off, LEDs off            | TODO              |
 | B+        | HDMI off, LEDs off, USB WiFi  | TODO              |
-| A+        | HDMI off, LEDs off            | TODO              |
-| A+        | HDMI off, LEDs off, USB WiFi  | TODO              |
+| A+        | HDMI off, LEDs off            | 80 mA (0.4W)      |
+| A+        | HDMI off, LEDs off, USB WiFi  | 160 mA (0.8W)     |
 
 Also, as a point of reference, when you power off a Raspberry Pi (any model), it typically uses 20-30 mA (0.1W) until you physically disconnect the power.
