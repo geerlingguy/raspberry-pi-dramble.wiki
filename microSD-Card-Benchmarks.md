@@ -8,14 +8,14 @@ Card Make/Model        | `hdparm` buffered | `hdparm` cached | `dd` write  | 4K 
 ---------------------- | ----------------- | --------------- | ----------- | ------------ | -------------
 OWC Envoy SSD (USB)    | 30.91 MB/s        | 440.65 MB/s     | 54.8 MB/s   | 7.06 MB/s    | 9.80 MB/s
 SanDisk Ultra Fit (USB)| 29.44 MB/s        | 428.07 MB/s     | 21.0 MB/s   | 4.61 MB/s    | 1.05 MB/s
-Kingston (C10)         | 12.57 MB/s        | 244.02 MB/s     | TODO        | 4.25 MB/s    | 0.08 MB/s
-SanDisk Ultra          | 17.73 MB/s        | 517.26 MB/s     | 12.3 MB/s   | 5.34 MB/s    | 1.52 MB/s
-SanDisk Extreme        | 21.18 MB/s        | 431.37 MB/s     | 28.8 MB/s   | 6.87 MB/s    | 1.95 MB/s
-SanDisk Extreme Pro    | 18.27 MB/s        | 423.66 MB/s     | TODO        | 6.60 MB/s    | 1.21 MB/s
-Samsung EVO            | 17.39 MB/s        | 503.67 MB/s     | 16.2 MB/s   | 5.36 MB/s    | 1.05 MB/s
 Samsung EVO+           | 18.45 MB/s        | 518.28 MB/s     | 22.1 MB/s   | 8.02 MB/s    | 3.00 MB/s
-PNY Turbo (C10 90MB/s) | 17.46 MB/s        | 403.46 MB/s     | 15.2 MB/s   | 6.25 MB/s    | 0.62 MB/s
+Samsung EVO            | 17.39 MB/s        | 503.67 MB/s     | 16.2 MB/s   | 5.36 MB/s    | 1.05 MB/s
+SanDisk Extreme Pro    | 18.43 MB/s        | 506.26 MB/s     | 28.4 MB/s   | 7.52 MB/s    | 1.18 MB/s
+SanDisk Extreme        | 21.18 MB/s        | 431.37 MB/s     | 28.8 MB/s   | 6.87 MB/s    | 1.95 MB/s
+SanDisk Ultra          | 17.73 MB/s        | 517.26 MB/s     | 12.3 MB/s   | 5.34 MB/s    | 1.52 MB/s
 Transcend Premium 300x | 17.58 MB/s        | 432.48 MB/s     | TODO        | 5.51 MB/s    | 0.99 MB/s
+PNY Turbo (C10 90MB/s) | 17.46 MB/s        | 403.46 MB/s     | 15.2 MB/s   | 6.25 MB/s    | 0.62 MB/s
+Kingston (C10)         | 12.57 MB/s        | 244.02 MB/s     | TODO        | 4.25 MB/s    | 0.08 MB/s
 No-name (C4)           | 13.37 MB/s        | 214.55 MB/s     | TODO        | Painful      | Excruciating
 
 ## Benchmarks
