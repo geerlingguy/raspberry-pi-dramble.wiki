@@ -19,25 +19,15 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 
 ## Other Raspberry Pi models
 
-| Pi Model | Pi State                        | Power Consumption |
-| -------- | ------------------------------- | ----------------- |
-| model 2 B | Bare, idle                     | 420 mA (2.1W)     |
-| model 2 B | Bare, idle, USB WiFi           | 480 mA (2.4W)     |
-| model 2 B | Bare, boot                     | TODO              |
-| model 2 B | BYODKM, boot, USB WiFi         | TODO              |
-| model 2 B | BYODKM, idle                   | TODO              |
-| Zero     | Bare, idle, HDMI off, LED off   | 30 mA (0.2W)      |
-| Zero     | Bare, idle, HDMI off            | 40 mA (0.2W)      |
-| Zero     | Bare, idle                      | 65 mA (0.3W)      |
-| Zero     | Bare, boot                      | 140 mA (0.7W)     |
-| Zero     | Bare, idle, HDMI off, USB WiFi  | 130 mA (0.7W)     |
-| Zero     | BYODKM, idle, USB WiFi          | 620 mA (2.1W)     |
-| Zero     | BYODKM, boot, USB WiFi          | 800 mA (2.7W)     |
-| A+       | Bare, idle, HDMI off            | 55 mA (0.3W)      |
-| A+       | Bare, idle                      | 80 mA (0.4W)      |
-| A+       | Bare, idle, HDMI off, USB WiFi  | 200 mA (1W)       |
-| B+       | Bare, idle                      | 240 mA (1.2W)     |
-| B+       | Bare, idle, USB WiFi            | 320 mA (1.5W)     |
-| B+       | Bare, boot                      | TODO              |
+| Pi Model  | Pi State                      | Power Consumption |
+| --------- | ----------------------------- | ----------------- |
+| model 2 B | HDMI off, LEDs off            | TODO              |
+| model 2 B | HDMI off, LEDs off, USB WiFi  | TODO              |
+| Zero      | HDMI off, LED off             | 80 mA (0.4W)      |
+| Zero      | HDMI off, LED off, USB WiFi   | TODO              |
+| B+        | HDMI off, LEDs off            | TODO              |
+| B+        | HDMI off, LEDs off, USB WiFi  | TODO              |
+| A+        | HDMI off, LEDs off            | TODO              |
+| A+        | HDMI off, LEDs off, USB WiFi  | TODO              |
 
 Also, as a point of reference, when you power off a Raspberry Pi (any model), it typically uses 20-30 mA (0.1W) until you physically disconnect the power.
