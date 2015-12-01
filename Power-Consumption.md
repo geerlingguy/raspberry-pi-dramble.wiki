@@ -23,12 +23,12 @@ For the below power tests, stock Rasbpian Lite was installed, and the measuremen
 
 | Pi Model  | Pi State                      | Power Consumption |
 | --------- | ----------------------------- | ----------------- |
-| model 2 B | HDMI off, LEDs off            | TODO              |
-| model 2 B | HDMI off, LEDs off, USB WiFi  | TODO              |
+| model 2 B | HDMI off, LEDs off            | 200 mA (1.0W)     |
+| model 2 B | HDMI off, LEDs off, USB WiFi  | 240 mA (1.2W)     |
 | Zero      | HDMI off, LED off             | 80 mA (0.4W)      |
 | Zero      | HDMI off, LED off, USB WiFi   | 120 mA (0.7W)     |
-| B+        | HDMI off, LEDs off            | TODO              |
-| B+        | HDMI off, LEDs off, USB WiFi  | TODO              |
+| B+        | HDMI off, LEDs off            | 180 mA (0.9W)     |
+| B+        | HDMI off, LEDs off, USB WiFi  | 220 mA (1.1W)     |
 | A+        | HDMI off, LEDs off            | 80 mA (0.4W)      |
 | A+        | HDMI off, LEDs off, USB WiFi  | 160 mA (0.8W)     |
 
