@@ -19,6 +19,8 @@ I use the [USB Charger Doctor](http://www.amazon.com/gp/product/B00GC9I61I/ref=a
 
 ## Other Raspberry Pi models
 
+For the below power tests, stock Rasbpian Lite was installed, and the measurement was taken after the Pi had been running idle for 1 minute, with nothing connected except USB WiFi as noted.
+
 | Pi Model  | Pi State                      | Power Consumption |
 | --------- | ----------------------------- | ----------------- |
 | model 2 B | HDMI off, LEDs off            | TODO              |
