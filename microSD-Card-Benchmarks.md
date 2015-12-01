@@ -16,7 +16,7 @@ SanDisk Extreme        | 18.51 MB/s        | 27.4 MB/s   | 8.10 MB/s    | 2.30 M
 SanDisk Ultra          | 17.73 MB/s        | 12.3 MB/s   | 5.34 MB/s    | 1.52 MB/s
 Transcend Premium 300x | 17.58 MB/s        | TODO        | 5.51 MB/s    | 0.99 MB/s
 PNY Turbo (C10 90MB/s) | 17.46 MB/s        | 15.2 MB/s   | 6.25 MB/s    | 0.62 MB/s
-Kingston (C10)         | 12.57 MB/s        | TODO        | 4.25 MB/s    | 0.08 MB/s
+Kingston (C10)         | 12.80 MB/s        | 12.8 MB/s   | 5.56 MB/s    | 0.17 MB/s
 No-name (C4)           | 13.37 MB/s        | Sad         | Painful      | Excruciating
 
 ## Benchmarks
