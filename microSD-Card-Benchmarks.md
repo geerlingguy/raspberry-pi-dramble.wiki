@@ -10,7 +10,7 @@ Card Make/Model        | `hdparm` buffered | `dd` write  | 4K rand read | 4K ran
 OWC Envoy SSD (USB)    | 30.91 MB/s        | 54.8 MB/s   | 7.06 MB/s    | 9.80 MB/s
 SanDisk Ultra Fit (USB)| 29.44 MB/s        | 21.0 MB/s   | 4.61 MB/s    | 1.05 MB/s
 Samsung EVO+           | 18.45 MB/s        | 22.1 MB/s   | 8.02 MB/s    | 3.00 MB/s
-Samsung EVO            | 17.39 MB/s        | 16.2 MB/s   | 5.36 MB/s    | 1.05 MB/s
+Samsung EVO            | 17.39 MB/s        | 10.4 MB/s   | 5.36 MB/s    | 1.05 MB/s
 SanDisk Extreme Pro    | 18.43 MB/s        | 28.4 MB/s   | 7.52 MB/s    | 1.18 MB/s
 SanDisk Extreme        | 18.51 MB/s        | 27.4 MB/s   | 8.10 MB/s    | 2.30 MB/s
 SanDisk Ultra          | 17.73 MB/s        | 12.3 MB/s   | 5.34 MB/s    | 1.52 MB/s
@@ -36,7 +36,7 @@ Setup:
 ### `dd` write
 
 ```
-sudo dd if=/dev/zero of=/drive/output bs=8k count=50k; sudo rm -f /drive/output
+sudo dd if=/dev/zero of=/drive/output bs=8k count=50k conv=fsync; sudo rm -f /drive/output
 ```
 
 Rationale: `dd` simply copies data from one place (`if`) to another (`of`). If your filesystem caches are big enough, this is a pretty poor disk speed comparison test. Because of that, make sure that `count` is set to a parameter large enough to cause the OS to actually write data to the drive (e.g. `50k` `8k` blocks ~= 400 MB, which shouldn't be able to be cached on a microSD card in a Pi!.
