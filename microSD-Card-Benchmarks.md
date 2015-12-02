@@ -7,16 +7,16 @@ Because of this, I went and purchased over a dozen different cards and have been
 
 Card Make/Model        | `hdparm` buffered | `dd` write  | 4K rand read | 4K rand write
 ---------------------- | ----------------- | ----------- | ------------ | -------------
-OWC Envoy SSD (USB)    | 30.91 MB/s        | 54.8 MB/s   | 7.06 MB/s    | 9.80 MB/s
-SanDisk Ultra Fit (USB)| 29.44 MB/s        | 21.0 MB/s   | 4.61 MB/s    | 1.05 MB/s
-Samsung EVO+           | 18.45 MB/s        | 22.1 MB/s   | 8.02 MB/s    | 3.00 MB/s
+OWC Envoy SSD (USB)    | 34.13 MB/s        | 34.4 MB/s   | 7.06 MB/s    | 8.20 MB/s
+SanDisk Ultra Fit (USB)| 31.72 MB/s        | 14.5 MB/s   | 4.99 MB/s    | 1.07 MB/s
+Samsung EVO+           | 18.45 MB/s        | 14.0 MB/s   | 8.02 MB/s    | 3.00 MB/s
 Samsung EVO            | 17.39 MB/s        | 10.4 MB/s   | 5.36 MB/s    | 1.05 MB/s
-SanDisk Extreme Pro    | 18.43 MB/s        | 28.4 MB/s   | 7.52 MB/s    | 1.18 MB/s
-SanDisk Extreme        | 18.51 MB/s        | 27.4 MB/s   | 8.10 MB/s    | 2.30 MB/s
+SanDisk Extreme Pro    | 18.43 MB/s        | 17.6 MB/s   | 7.52 MB/s    | 1.18 MB/s
+SanDisk Extreme        | 18.51 MB/s        | 18.3 MB/s   | 8.10 MB/s    | 2.30 MB/s
 SanDisk Ultra          | 17.73 MB/s        | 7.3 MB/s    | 5.34 MB/s    | 1.52 MB/s
-Transcend Premium 300x | 18.14 MB/s        | 16.7 MB/s   | 5.21 MB/s    | 0.84 MB/s
-PNY Turbo (C10 90MB/s) | 17.46 MB/s        | 15.2 MB/s   | 6.25 MB/s    | 0.62 MB/s
-Kingston (C10)         | 12.80 MB/s        | 12.8 MB/s   | 5.56 MB/s    | 0.17 MB/s
+Transcend Premium 300x | 18.14 MB/s        | 10.3 MB/s   | 5.21 MB/s    | 0.84 MB/s
+PNY Turbo (C10 90MB/s) | 17.46 MB/s        | TODO        | 6.25 MB/s    | 0.62 MB/s
+Kingston (C10)         | 12.80 MB/s        | 7.2 MB/s    | 5.56 MB/s    | 0.17 MB/s
 No-name (C4)           | 13.37 MB/s        | Sad         | Painful      | Excruciating
 
 ## Benchmarks
