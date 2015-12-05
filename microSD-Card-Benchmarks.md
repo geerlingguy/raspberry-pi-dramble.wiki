@@ -10,6 +10,7 @@ Card Make/Model        | `hdparm` buffered | `dd` write  | 4K rand read | 4K ran
 OWC Envoy SSD (USB)    | 34.13 MB/s        | 34.4 MB/s   | 7.06 MB/s    | 8.20 MB/s
 SanDisk Ultra Fit (USB)| 31.72 MB/s        | 14.5 MB/s   | 4.99 MB/s    | 1.07 MB/s
 Samsung EVO+           | 18.45 MB/s        | 14.0 MB/s   | 8.02 MB/s    | 3.00 MB/s
+Samsung Pro            | 18.39 MB/s        | 18.2 MB/s   | 7.66 MB/s    | 1.01 MB/s
 Samsung EVO            | 17.39 MB/s        | 10.4 MB/s   | 5.36 MB/s    | 1.05 MB/s
 SanDisk Extreme Pro    | 18.43 MB/s        | 17.6 MB/s   | 7.52 MB/s    | 1.18 MB/s
 SanDisk Extreme        | 18.51 MB/s        | 18.3 MB/s   | 8.10 MB/s    | 2.30 MB/s
