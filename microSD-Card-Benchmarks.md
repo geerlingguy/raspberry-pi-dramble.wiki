@@ -15,6 +15,7 @@ Samsung EVO            | 17.39 MB/s        | 10.4 MB/s   | 5.36 MB/s    | 1.05 M
 SanDisk Extreme Pro    | 18.43 MB/s        | 17.6 MB/s   | 7.52 MB/s    | 1.18 MB/s
 SanDisk Extreme        | 18.51 MB/s        | 18.3 MB/s   | 8.10 MB/s    | 2.30 MB/s
 SanDisk Ultra          | 17.73 MB/s        | 7.3 MB/s    | 5.34 MB/s    | 1.52 MB/s
+NOOBS (1.4, C6)        | 17.62 MB/s        | 6.5 MB/s    | 5.63 MB/s    | 1.01 MB/s
 Transcend Premium 300x | 18.14 MB/s        | 10.3 MB/s   | 5.21 MB/s    | 0.84 MB/s
 PNY Turbo (C10 90MB/s) | 17.46 MB/s        | TODO        | 6.25 MB/s    | 0.62 MB/s
 Kingston (C10)         | 12.80 MB/s        | 7.2 MB/s    | 5.56 MB/s    | 0.17 MB/s
