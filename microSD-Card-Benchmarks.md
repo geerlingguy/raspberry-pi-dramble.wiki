@@ -5,21 +5,25 @@ There is an **order-of-magnitude difference** between most cheap cards and the s
 Because of this, I went and purchased over a dozen different cards and have been putting them through their paces. Here are the results of those efforts, in a nice tabular format:
 
 
-Card Make/Model        | `hdparm` buffered | `dd` write  | 4K rand read | 4K rand write
----------------------- | ----------------- | ----------- | ------------ | -------------
-OWC Envoy SSD (USB)    | 34.13 MB/s        | 34.4 MB/s   | 7.06 MB/s    | 8.20 MB/s
-SanDisk Ultra Fit (USB)| 31.72 MB/s        | 14.5 MB/s   | 4.99 MB/s    | 1.07 MB/s
-Samsung EVO+           | 18.45 MB/s        | 14.0 MB/s   | 8.02 MB/s    | 3.00 MB/s
-Samsung Pro            | 18.39 MB/s        | 18.2 MB/s   | 7.66 MB/s    | 1.01 MB/s
-Samsung EVO            | 17.39 MB/s        | 10.4 MB/s   | 5.36 MB/s    | 1.05 MB/s
-SanDisk Extreme Pro    | 18.43 MB/s        | 17.6 MB/s   | 7.52 MB/s    | 1.18 MB/s
-SanDisk Extreme        | 18.51 MB/s        | 18.3 MB/s   | 8.10 MB/s    | 2.30 MB/s
-SanDisk Ultra          | 17.73 MB/s        | 7.3 MB/s    | 5.34 MB/s    | 1.52 MB/s
-NOOBS (1.4, C6)        | 17.62 MB/s        | 6.5 MB/s    | 5.63 MB/s    | 1.01 MB/s
-Transcend Premium 300x | 18.14 MB/s        | 10.3 MB/s   | 5.21 MB/s    | 0.84 MB/s
-PNY Turbo (C10 90MB/s) | 17.46 MB/s        | TODO        | 6.25 MB/s    | 0.62 MB/s
-Kingston (C10)         | 12.80 MB/s        | 7.2 MB/s    | 5.56 MB/s    | 0.17 MB/s
-No-name (C4)           | 13.37 MB/s        | Sad         | Painful      | Excruciating
+Card Make/Model              | `hdparm` buffered | `dd` write  | 4K rand read | 4K rand write
+---------------------------- | ----------------- | ----------- | ------------ | -------------
+OWC Envoy SSD (USB) 64GB     | 34.13 MB/s        | 34.4 MB/s   | 7.06 MB/s    | 8.20 MB/s
+SanDisk Ultra Fit (USB) 32GB | 31.72 MB/s        | 14.5 MB/s   | 4.99 MB/s    | 1.07 MB/s
+Samsung EVO+ 32GB            | 18.45 MB/s        | 14.0 MB/s   | 8.02 MB/s    | 3.00 MB/s
+Samsung Pro 16GB             | 18.39 MB/s        | 18.2 MB/s   | 7.66 MB/s    | 1.01 MB/s
+Samsung EVO 16GB             | 17.39 MB/s        | 10.4 MB/s   | 5.36 MB/s    | 1.05 MB/s
+SanDisk Extreme Pro 8GB      | 18.43 MB/s        | 17.6 MB/s   | 7.52 MB/s    | 1.18 MB/s
+SanDisk Extreme 16GB         | 18.51 MB/s        | 18.3 MB/s   | 8.10 MB/s    | 2.30 MB/s
+SanDisk Ultra 16GB           | 17.73 MB/s        | 7.3 MB/s    | 5.34 MB/s    | 1.52 MB/s
+NOOBS (1.4, C6) 8GB          | 17.62 MB/s        | 6.5 MB/s    | 5.63 MB/s    | 1.01 MB/s
+Transcend Premium 300x 32GB  | 18.14 MB/s        | 10.3 MB/s   | 5.21 MB/s    | 0.84 MB/s
+PNY Turbo (C10 90MB/s) 16GB  | 17.46 MB/s        | TODO        | 6.25 MB/s    | 0.62 MB/s
+Toshiba (C10 40MB/s) 16GB    | 17.66 MB/s        | 11.2 MB/s   | 5.21 MB/s    | 0.21 MB/s
+Sony (C10 70MB/s) 16GB       | 15.38 MB/s        | 8.9 MB/s    | 2.47 MB/s    | 0.24 MB/s
+Kingston (C10) 16GB          | 17.78 MB/s        | 9.0 MB/s    | 5.75 MB/s    | 0.21 MB/s
+Kingston (C10) 8GB           | 12.80 MB/s        | 7.2 MB/s    | 5.56 MB/s    | 0.17 MB/s
+Nasya (C10) 16GB             | 16.05 MB/s        | 8.4 MB/s    | 2.28 MB/s    | 0.38 MB/s
+No-name (C4) 4GB             | 13.37 MB/s        | Sad         | Painful      | Excruciating
 
 ## Benchmarks
 
