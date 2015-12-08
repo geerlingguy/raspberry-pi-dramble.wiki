@@ -46,7 +46,7 @@ Rationale: `dd` simply copies data from one place (`if`) to another (`of`). If y
 ### `iozone` 4K Random read/write
 
 ```
-iozone -e -I -a -s 100M -r 4k -i 2 [-f /path/to/file]
+iozone -e -I -a -s 100M -r 4k -i 0 -i 1 -i 2 [-f /path/to/file]
 ```
 
 Rationale: `iozone` is a very robust filesystem benchmark tool, which does a lot of useful tests that make sure you're getting a broad overview of read and write performance for a variety of block sizes and situations. I like the lower block size random I/O tests especially, because many operations (like logging data, writing a row to an ACID-compliant database, or bulk loading of data) require as fast of small-block-size random I/O as possible.
