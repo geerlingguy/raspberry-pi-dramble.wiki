@@ -12,7 +12,7 @@ D8 beta10 | Minimal profile | `/` page | 143.56
 D8 beta10 | Minimal profile, authenticated | `/` page | 114.90
 
   - Example benchmark used (non-auth requests): `wrk -t4 -c48 -d10 http://pidramble.com/?nocache=true`
-  - Example benchmark used (authed requests): `ab -n 750 -c 10 -C "SESS1234:XYZ" http://pidramble.com/?nocache=true`
+  - Example benchmark used (authed requests): `ab -n 750 -c 10 -C "SESS1234=XYZ" http://pidramble.com/?nocache=true`
   - Performance gain from using Redis as default cache backend: **~15% faster**
 
 ### MySQL benchmarks
