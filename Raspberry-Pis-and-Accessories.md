@@ -1,1 +1,1 @@
-This page has been moved: http://www.pidramble.com/wiki/hardware/pis
+This page has moved: http://www.pidramble.com/wiki/hardware/pis
