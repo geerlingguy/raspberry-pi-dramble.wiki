@@ -1,1 +1,1 @@
-This wiki has been moved: http://www.pidramble.com/wiki
+This wiki has moved: http://www.pidramble.com/wiki
